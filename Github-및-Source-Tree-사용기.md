@@ -10,7 +10,7 @@
 - release: 배포를 위한 준비를 하는 브랜치. develop에서 다음 배포를 위한 개발이 모두 완료되면 생성하고, 각종 메타데이터나 작은 버그를 수정합니다. 배포 준비가 완료되면 버전 태그를 붙여 master와 develop에 각각 머지합니다.
 - hotfix: 배포된 버전에 긴급한 변경 사항이 있을 때 사용합니다. master로부터 생성하고, 긴급한 이슈가 해결되면 master와 develop에 머지합니다.
 
- <br> <br>
+ <br> 
 ## Source Tree
 
 ![](http://imgur.com/1XIfCGI.jpg) <br>
@@ -35,7 +35,7 @@
 ![](http://imgur.com/Mb9zDUW.jpg) <br>
 master 브랜치를 받아옵니다. <br>
 
-![](http://imgur.com/Mb9zDUW.jpg) <br>
+![](http://imgur.com/lPX6k38.jpg) <br>
 처음으로 git flow를 적용했다면 default branch를 develop으로 변경해야 합니다. <br>
 
 ![](http://imgur.com/DwArYqC.jpg) <br>
@@ -103,4 +103,4 @@ Source Tree에서 자동으로 develop과 master에 태그를 달아 merge하고
 hotfix작업이 완료되었으면 상단의 "깃플로우"버튼을 클릭한 후 "핫픽스 마무리"버튼 클릭 <br>
 
 ![](http://imgur.com/YShuaFX.jpg) <br>
-이 역시 Source Tree에서 자동으로 develop과 master에 merge해줍니다. <br>
+이 역시 Source Tree에서 자동으로 develop과 master에 merge해줍니다. 그 후, develop, master와 태그 모두 push해줍니다.<br>
