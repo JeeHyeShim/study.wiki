@@ -13,94 +13,94 @@
 
 ## Source Tree
 
-![](http://imgur.com/1XIfCGI)
+![](http://imgur.com/1XIfCGI.jpg)
 초기 화면
 
-![](http://imgur.com/Ms5HMyK)
+![](http://imgur.com/Ms5HMyK.jpg)
 저장소 생성 창
 
-![](http://imgur.com/Ms5HMyK)
+![](http://imgur.com/Ms5HMyK.jpg)
 저장소 생성 후
 
 
 ## Source Tree를 이용한 Git Flow
 
-![](http://imgur.com/EcGPipN)
+![](http://imgur.com/EcGPipN.jpg)
 "깃플로우" 버튼 클릭
 
-![](http://imgur.com/CqOU0JD)
+![](http://imgur.com/CqOU0JD.jpg)
 이미 git flow 작업중이던 파일은 master까지 받아와야 git flow 적용 가능합니다.
 
-![](http://imgur.com/59q3E6m)
-![](http://imgur.com/Mb9zDUW)
+![](http://imgur.com/59q3E6m.jpg)
+![](http://imgur.com/Mb9zDUW.jpg)
 master 브랜치를 받아옵니다.
 
-![](http://imgur.com/Mb9zDUW)
+![](http://imgur.com/Mb9zDUW.jpg)
 처음으로 git flow를 적용했다면 default branch를 develop으로 변경해야 합니다.
 
-![](http://imgur.com/DwArYqC)
+![](http://imgur.com/DwArYqC.jpg)
 "확인"을 누르면 Git Flow가 셋팅됩니다,
 
 ### 새로운 기능 추가
-![](http://imgur.com/vjjl3xx)
+![](http://imgur.com/vjjl3xx.jpg)
 상단의 "깃플로우" 클릭 후 "새 기능 시작" 버튼 클릭
 
-![](http://imgur.com/W9HiTc2)
-![](http://imgur.com/hoqoX0h)
+![](http://imgur.com/W9HiTc2.jpg)
+![](http://imgur.com/hoqoX0h.jpg)
 새로운 feature branch를 생성합니다.
 
-![](http://imgur.com/4OK6dIH)
+![](http://imgur.com/4OK6dIH.jpg)
 작업 후 stage, commit.
 
-![](http://imgur.com/SO7DasX)
+![](http://imgur.com/SO7DasX.jpg)
 commit한 모습.
 
-![](http://imgur.com/Oby8rTA)
+![](http://imgur.com/Oby8rTA.jpg)
 상단의 "push"버튼 클릭
 
 ### Pull Request
-![](http://imgur.com/f7qjDiV)
+![](http://imgur.com/f7qjDiV.jpg)
 github.com에서 프로젝트>Pull request. "New pull request" 버튼 클릭
 
-![](http://imgur.com/G0e5Gq6)
-![](http://imgur.com/vmBbMCP)
+![](http://imgur.com/G0e5Gq6.jpg)
+![](http://imgur.com/vmBbMCP.jpg)
 compare를 작업했던 브랜치로 설정하면 pull request를 만들 수 있습니다.
 
-![](http://imgur.com/s1Jb0Kb)
-![](http://imgur.com/1szYXUK)
-![](http://imgur.com/26FdwBk)
+![](http://imgur.com/s1Jb0Kb.jpg)
+![](http://imgur.com/1szYXUK.jpg)
+![](http://imgur.com/26FdwBk.jpg)
 코멘트를 작성해 create하면 Pull request 탭에 숫자가 1로 늘어납니다.  수정된 부분을 확인하고 코멘트를 달 수 있습니다. 
 
-![](http://imgur.com/fhM3MNx)
+![](http://imgur.com/fhM3MNx.jpg)
 코멘트 작성 예시
 
-![](http://imgur.com/le0KkA4)
+![](http://imgur.com/le0KkA4.jpg)
 Merge하는 시점은 팀에서 협의하여 정합니다. "Merge pull request"버튼을 누르면 merged로 상태가 바뀝니다. 단, 충돌이 생기면 해당 버튼이 비활성화 됩니다.
 
-![](http://imgur.com/ZnHEvRR)
+![](http://imgur.com/ZnHEvRR.jpg)
 Source Tree에 반영된 모습. merge후엔 해당 브랜치를 삭제합니다.
 
 ### 새 release 추가
-![](http://imgur.com/ZnHEvRR)
-![](http://imgur.com/gabxGDA)
+![](http://imgur.com/ZnHEvRR.jpg)
+![](http://imgur.com/gabxGDA.jpg)
 상단의 "깃플로우"를 클릭한 후 "새 릴리즈 시작"버튼을 클릭하면 릴리즈명으로 브랜치가 하나 생겨납니다.
 
-![](http://imgur.com/yw2KEv1)
+![](http://imgur.com/yw2KEv1.jpg)
 릴리즈 준비가 완료되었으면 상단의 "깃플로우"를 클릭한 후 "릴리즈 마무리"버튼 클릭
 
-![](http://imgur.com/dbNa0ta)
+![](http://imgur.com/dbNa0ta.jpg)
 Source Tree에서 자동으로 develop과 master에 태그를 달아 merge하고 브랜치 삭제까지 완료해줍니다.
 
-![](http://imgur.com/kxlDALI)
-![](http://imgur.com/j8koZCi)
+![](http://imgur.com/kxlDALI.jpg)
+![](http://imgur.com/j8koZCi.jpg)
 그 후, develop과 master, 태그까지 모두 push해줍니다.
 
 ### 새 hotfix 추가
-![](http://imgur.com/33iMzoN)
+![](http://imgur.com/33iMzoN.jpg)
 역시 상단의 "깃플로우"를 클릭한 후 "새 핫픽스 시작"버튼을 클릭합니다.
 
-![](http://imgur.com/33iMzoN)
+![](http://imgur.com/33iMzoN.jpg)
 hotfix작업이 완료되었으면 상단의 "깃플로우"버튼을 클릭한 후 "핫픽스 마무리"버튼 클릭
 
-![](http://imgur.com/YShuaFX)
+![](http://imgur.com/YShuaFX.jpg)
 이 역시 Source Tree에서 자동으로 develop과 master에 merge해줍니다.
